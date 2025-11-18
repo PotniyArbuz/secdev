@@ -1,5 +1,7 @@
 # SecDev Course Template
 
+![CI](https://github.com/PotniyArbuz/secdev/actions/workflows/ci.yml/badge.svg?branch=p08-cicd-minimal&event=pull_request)
+
 Стартовый шаблон для студенческого репозитория (HSE SecDev 2025).
 
 ## Быстрый старт
