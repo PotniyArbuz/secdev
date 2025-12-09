@@ -1,0 +1,20 @@
+title = "Habit Tracker - Gitleaks config"
+
+[[rules]]
+description = "Generic API key"
+regex = '''(?i)(api[-_]?key|apikey)['":\s]+['"][0-9a-zA-Z]{16,64}['"]'''
+
+[allowlist]
+description = "Игнорируем тестовые данные и отчёты"
+paths = [
+  "EVIDENCE/",
+  "tests/",
+  "docs/",
+  ".github/",
+  "security/"
+]
+regexes = [
+  '''fake[-_]?token''',
+  '''TEST_SECRET_DO_NOT_USE''',
+  '''example[-_]?key'''
+]
