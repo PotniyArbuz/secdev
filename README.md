@@ -1,5 +1,8 @@
 # SecDev Course Template
 
+Security - SBOM & SCA
+https://github.com/PotniyArbuz/secdev/actions/workflows/ci-sbom-sca.yml/badge.svg
+
 ![CI](https://github.com/PotniyArbuz/secdev/actions/workflows/ci.yml/badge.svg?branch=main&event=pull_request)
 
 Стартовый шаблон для студенческого репозитория (HSE SecDev 2025).
