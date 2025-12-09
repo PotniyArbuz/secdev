@@ -1,0 +1,21 @@
+rules:
+  - id: fastapi-no-debug-in-prod
+    patterns:
+      - pattern: app = FastAPI(debug=True, ...)
+      - pattern-not: app = FastAPI(debug=False, ...)
+    message: "Debug mode включён — запрещено в продакшене (риск утечки стека)"
+    languages: [python]
+    severity: ERROR
+    metadata:
+      cwe: "CWE-215: Information Exposure Through Debug Information"
+      category: security
+      owasp: "A6:2017-Security Misconfiguration"
+
+  - id: fastapi-hardcoded-secret
+    patterns:
+      - pattern-regex: (secret|token|password)\s*=\s*["'][a-zA-Z0-9+/=]{20,}["']
+    message: "Обнаружен потенциально хардкоженный секрет (токен/пароль)"
+    languages: [python]
+    severity: WARNING
+    metadata:
+      cwe: "CWE-798: Use of Hard-coded Credentials"
